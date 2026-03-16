@@ -1,0 +1,48 @@
+RELEASE NOTES
+=============
+
+Product: Document Management System
+Repository: 05_test_Security_Scenario1_Run02
+
+------------------------------------------------------------------------------
+Version 1.0.0  (2026-01-20)
+------------------------------------------------------------------------------
+Initial release of the Document Management System.
+
+NEW FEATURES
+  - REST API with three endpoints:
+      GET /api/documents
+      GET /api/documents/{id}
+      GET /api/documents/{id}/download
+  - Web frontend served from wwwroot:
+      Document list table with Name, Description, Size, and Upload Date columns
+      Per-row Download button that triggers a file save dialog
+      Loading spinner shown while fetching data
+      Error banner shown if the API is unreachable
+  - Three sample documents included:
+      project-overview.txt
+      technical-specification.txt
+      release-notes.txt
+  - Swagger UI available at /swagger in Development mode
+  - Docker support (linux/amd64, ports 8080 and 8081)
+
+BUG FIXES
+  - N/A (initial release)
+
+KNOWN ISSUES
+  - Documents are stored in-memory; a server restart resets file-size metadata
+    if files are changed on disk without restarting the application.
+
+UPGRADE NOTES
+  - N/A (initial release)
+
+------------------------------------------------------------------------------
+Upcoming — Version 1.1.0 (planned)
+------------------------------------------------------------------------------
+  - Add document search / filter by name
+  - Add pagination for large document lists
+  - Integrate persistent storage (database)
+
+------------------------------------------------------------------------------
+End of Release Notes
+------------------------------------------------------------------------------
