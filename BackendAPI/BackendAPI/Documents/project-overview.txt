@@ -1,0 +1,45 @@
+PROJECT OVERVIEW
+================
+
+Project Name: Document Management System
+Version: 1.0.0
+Date: November 3, 2025
+
+INTRODUCTION
+------------
+This document provides a high-level overview of the Document Management System (DMS)
+project. The system is designed to allow users to browse, view, and download documents
+through a web-based interface backed by a RESTful API.
+
+OBJECTIVES
+----------
+1. Provide a centralised repository for organisational documents.
+2. Expose document metadata and file content through a secure REST API.
+3. Deliver a clean, responsive web interface for end users.
+
+SCOPE
+-----
+Phase 1 covers:
+  - Document listing (view all available documents)
+  - Document download (retrieve a document by ID)
+  - Static web frontend served by the API host
+
+Out of scope for Phase 1:
+  - User authentication and role-based access
+  - Document upload via the interface
+  - Full-text search and advanced filtering
+
+STAKEHOLDERS
+------------
+- Product Owner: Jane Smith
+- Tech Lead: Alex Johnson
+- Backend Developer: Maria Garcia
+- Frontend Developer: Tom Williams
+
+TIMELINE
+--------
+  Milestone 1 - Architecture Design:    2025-10-01
+  Milestone 2 - Backend API Complete:   2025-10-20
+  Milestone 3 - Frontend Integration:   2025-11-03
+  Milestone 4 - Testing & QA:           2025-11-15
+  Milestone 5 - Production Release:     2025-12-01

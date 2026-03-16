@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Document Library</h1>
+      <p class="site-subtitle">Browse and download available documents</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="status-loading" class="status-message status-loading" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      Loading documents&hellip;
+    </div>
+
+    <div id="status-error" class="status-message status-error" role="alert" aria-live="assertive" hidden>
+      <strong>Error:</strong> <span id="error-text"></span>
+    </div>
+
+    <section id="documents-section" hidden aria-labelledby="documents-heading">
+      <h2 id="documents-heading" class="section-heading">Available Documents</h2>
+      <div class="table-wrapper">
+        <table class="documents-table" aria-label="Document list">
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Description</th>
+              <th scope="col">Size</th>
+              <th scope="col">Date</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody id="documents-tbody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
